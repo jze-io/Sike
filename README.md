@@ -1,19 +1,14 @@
 # SIKE
 
-Interactive sneaker hero for the SIKE running line.
+An interactive sneaker hero and colourway selector for the SIKE running line.
 
-## Layout
+Twelve colourways, each with its own model name and theme palette – the whole page
+re-themes as you browse. The product picker borrows console-game UI cues (hexagon
+badges, round X/Y/B key buttons, a chunky progress bar, a GOLD rank pill) but stays a
+real shop: a big sneaker in the middle, the model name behind it, product facts, a
+colourway selector, and size guide / wishlist / add-to-bag along the bottom.
 
-- `sike-react/` – the app (Vite + React 19 + TypeScript + Tailwind CSS v4)
-- `shoes/` – source shoe images kept for reference (original uploads and transparent cutouts).
-  The app serves its own copies from `sike-react/public/shoes/cut/`.
+Switch shoes with the mouse wheel or trackpad, swipe on touch, the arrow keys, the
+arrows, or the thumbnails.
 
-## Run
-
-```bash
-cd sike-react
-npm install
-npm run dev
-```
-
-Then open the printed local URL (defaults to http://127.0.0.1:5173).
+Production: https://sike-virid.vercel.app
