@@ -11,4 +11,4 @@ colourway selector, and size guide / wishlist / add-to-bag along the bottom.
 Switch shoes with the mouse wheel or trackpad, swipe on touch, the arrow keys, the
 arrows, or the thumbnails.
 
-Production: https://sike-virid.vercel.app
+
